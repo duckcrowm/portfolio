@@ -1,8 +1,8 @@
 import Link from 'next/link'
 import { permanentRedirect } from 'next/navigation'
 import { BackButton } from '@/components/back-button'
-import { DreamBeforeAfterVideo } from '@/components/dream-before-after-video'
 import { L } from '@/components/language-provider'
+import { ReelsVideos } from '@/components/reels-videos'
 import { SiteHeader } from '@/components/site-header'
 import { content, projectCovers } from '@/lib/portfolio-data'
 import { withBasePath } from '@/lib/base-path'
@@ -66,20 +66,7 @@ export default async function ProjectDetailPage({
           <h2 id="reels-video-title" className={projectSectionHeadingClass}>
             <span className="text-primary">Edit video</span>
           </h2>
-          <div className="flex flex-wrap gap-6">
-            <DreamBeforeAfterVideo />
-            <video
-              aria-label="Tiếp Lửa AIC 2026"
-              src={withBasePath('/images/projects/aic-2026/social/reels.mp4')}
-              poster={withBasePath('/images/projects/aic-2026/social/reels-poster.jpg')}
-              width={720}
-              height={1280}
-              controls
-              playsInline
-              preload="metadata"
-              className="mx-auto block aspect-[9/16] h-auto w-full max-w-xs rounded-xl border border-border bg-black sm:mx-0"
-            />
-          </div>
+          <ReelsVideos />
         </section>
       </ProjectCaseStudyLayout>
     )

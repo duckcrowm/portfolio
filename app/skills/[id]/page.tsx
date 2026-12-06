@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { BackButton } from '@/components/back-button'
-import { DreamBeforeAfterVideo } from '@/components/dream-before-after-video'
 import { L } from '@/components/language-provider'
+import { ReelsVideos } from '@/components/reels-videos'
 import { SiteHeader } from '@/components/site-header'
 import { mocHuongChildCareDesign, mocHuongDesigns } from '@/lib/moc-huong-designs'
 import { skillImages, type SkillId } from '@/lib/portfolio-data'
@@ -165,7 +165,7 @@ export default async function SkillGalleryPage({
       {isDesignGallery && (
         <section id="edit-video" aria-labelledby="edit-video-title">
           <h2 id="edit-video-title" className="mb-6 text-3xl font-display font-bold tracking-tight">Edit video</h2>
-          <DreamBeforeAfterVideo />
+          <ReelsVideos />
         </section>
       )}
     </section>
