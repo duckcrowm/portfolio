@@ -90,6 +90,7 @@ const certificates: { title: string; score?: string; detail?: string }[] = [
   { title: 'TOEIC Speaking & Writing', score: '300/400' },
   { title: 'TOEIC Listening & Reading', score: '790/990' },
   { title: 'Microsoft Office Specialist (MOS) – Microsoft 365 Apps', detail: 'Word, Excel & PowerPoint' },
+  { title: 'Google Analytics Certification (GA4)', detail: 'Google' },
 ]
 
 const vi = {
